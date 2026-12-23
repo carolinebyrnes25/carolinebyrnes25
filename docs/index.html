@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Caroline Byrnes · Selected projects</title>
+<meta name="description" content="Four personal projects by Caroline Byrnes. Explore the Household Finance Dashboard, Baby Answers, Murph Tracker and Holiday List.">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#faf9f6;color:#193732;font:17px/1.54 system-ui,sans-serif}main{max-width:1190px;padding:32px 32px 58px;margin:auto}
+nav,footer,.links,.choices{display:flex;gap:10px 20px;align-items:center;flex-wrap:wrap}nav{justify-content:space-between;border-bottom:1px solid #cdd7ce;padding:0 0 15px}
+h1,h2{font:normal clamp(40px,5vw,63px)/1.02 Georgia,serif;letter-spacing:-.042em;margin:16px 0}h1{font-size:clamp(48px,6.5vw,84px);margin-top:32px}header{display:flex;align-items:center;justify-content:space-between;gap:18px;margin:10px 0 30px}header p{max-width:428px;margin:12px 0 0}
+p{margin:18px 0}a{color:inherit;text-underline-offset:4px;text-decoration-thickness:1px;font-size:15px;font-weight:600}a:hover{text-decoration-thickness:2px}
+article{--accent:#183d37;--tint:#cfece4;display:grid;grid-template-columns:0.8fr 1.2fr;gap:4.5%;padding:4%;align-items:center;margin:0 0 32px;background:var(--paper);color:var(--accent);border-radius:22px;scroll-margin:14px}
+small{font-weight:700;letter-spacing:.13em;font-size:12px}button{font:inherit;cursor:pointer;color:inherit}
+.links{margin-top:24px}.cta{background:var(--accent);padding:11px 16px;border-radius:8px;color:var(--paper);text-decoration:none}.cta:hover{box-shadow:0 0 0 2px var(--paper),0 0 0 4px var(--accent)}
+#finance{--paper:#103c36;--accent:#fffef5;--tint:#d8f399}#finance .cta{background:var(--tint)}#finance small{color:var(--tint)}
+#baby{--paper:#e7e8f7;--accent:#222b55;--tint:#cdcfee}
+#murph{--paper:#e3ebf4;--accent:#112f52;--tint:#c5d5eb}
+#holiday{--paper:#e2f3fa;--accent:#193b5e;--tint:#c2dfec}
+img{display:block;width:100%;height:auto}figure{margin:0;min-width:0}
+figure>button{width:100%;display:block;cursor:zoom-in;border:none;padding:0;background:transparent;border-radius:11px}
+figure img{border-radius:10px;box-shadow:0 12px 27px #12233920}figcaption{margin-top:10px;font-size:13px;text-align:center}
+.phones{display:grid;grid-template-columns:1fr 1fr;align-items:start;gap:4%;max-width:528px;margin:auto}
+.phones img{outline:1px solid #21345428;border:5px solid #fff;border-radius:22px}.phones button+button{margin-top:34px}.phones figcaption{grid-column:span 2;margin:0}
+.choices{gap:6px;margin-top:24px}.choices button{border:1px solid currentColor;background:transparent;padding:7px 11px;border-radius:20px;font-size:14px;font-weight:600}.choices button[aria-pressed=true]{background:var(--accent);color:var(--paper);border-color:transparent}#finance .choices button[aria-pressed=true]{background:var(--tint)}
+.caption{font-size:15px;min-height:4.65em;margin-top:13px}
+dialog{border:0;padding:10px;background:white;max-width:96vw;max-height:96dvh;border-radius:12px;overflow:auto}dialog img{display:block;max-height:84dvh;max-width:90vw;width:auto;height:auto}dialog::backdrop{background:#091d25ca}dialog button{display:block;margin:0 0 9px auto;background:#183d37;color:white;border:0;padding:7px 14px;font-size:15px;border-radius:7px}footer{justify-content:space-between;padding:0 6px}
+@media(max-width:900px){header{display:block}header p{max-width:630px}article{grid-template-columns:1fr 1.08fr;gap:18px}h2{font-size:38px}.phones{display:block}.phones button+button{display:none}.phones img{max-width:300px;margin:auto}.phones figcaption{margin-top:12px}}
+@media(max-width:740px){main{padding:18px 14px 36px}body{font-size:16px}small{font-size:10px}article{display:flex;flex-direction:column;align-items:stretch;padding:24px 18px;margin-bottom:18px;border-radius:17px;gap:4px}article>div{display:contents}article h2{margin:6px 0 8px}article p{margin:0 0 12px}.choices{margin:0 0 9px}.caption{order:3;margin:10px 0 0;min-height:0}.links{order:4;margin-top:14px;gap:13px}.phones img{max-width:245px}figure{width:100%}.choices button{font-size:13px;padding:6px 10px}nav a,.links a{font-size:14px}h1{margin-top:26px}header{margin-bottom:24px}nav{gap:7px}}
+</style></head>
+<body><main>
+<nav><small>TRUST &amp; SAFETY · PRODUCT MANAGEMENT</small><a href="https://github.com/carolinebyrnes25">GitHub ↗</a></nav>
+<header><h1>Caroline Byrnes</h1><p>I build tools for people making safety decisions. Outside work, I used AI coding tools to design and build these four projects for my family.</p></header>
+<article id="finance"><div><small>FEATURED PROJECT · INTERACTIVE DEMO</small><h2>Household Finance Dashboard</h2>
+<p>Between my husband and me, we had checking and investment accounts, retirement plans, credit cards and accounts for our son. I wanted one place to see what we own, what we owe, where our money goes and how much we’re putting away.</p><div class="choices" role="group" aria-label="Household Finance Dashboard screens"><button aria-pressed="true" data-img="finance/preview.png" data-note="The view selector changes whose accounts are included across the entire dashboard, from net worth to individual purchases.">Family view</button><button aria-pressed="false" data-img="finance/investing.png" data-note="I can see what we own across all our investment accounts, then open a single account to separate investment gains from money we added.">Investing</button><button aria-pressed="false" data-img="finance/spending.png" data-note="I can start with what we spent as a family, then see which cards we used and what we bought from each merchant.">Spending</button></div>
+<p class="caption" aria-live="polite">The view selector changes whose accounts are included across the entire dashboard, from net worth to individual purchases.</p><div class="links"><a class="cta" href="https://carolinebyrnes25.github.io/household-finance-dashboard/">Open dashboard</a><a href="https://carolinebyrnes25.github.io/household-finance-dashboard/engineering.html">How I built it</a></div></div>
+<figure class="wide"><button><img src="finance/preview.png" alt="Household Finance Dashboard · Family view"></button><figcaption>Fictional data · Select a screen to enlarge</figcaption></figure></article>
+<article id="baby"><div><small>MOBILE REFERENCE · SCREEN GALLERY</small><h2>Baby Answers</h2>
+<p>I kept flipping between parenting books to find the same answers. At 3 a.m. I wanted to type a few words and see which guide said what.</p><div class="choices" role="group" aria-label="Baby Answers screens"><button aria-pressed="true" data-img="screens/topics.webp" data-note="The question box is always up top. When I don’t know what to ask, the topic counts tell me where to start.">Topics</button><button aria-pressed="false" data-img="screens/sources.webp" data-note="Each question carries a source label before you even open it. The guides are searchable offline after the first visit.">Sources</button><button aria-pressed="false" data-img="screens/night.webp" data-note="I wanted to read in a dark room. The source and the bottom line stay easy to spot even with the lights off.">Night mode</button></div>
+<p class="caption" aria-live="polite">The question box is always up top. When I don’t know what to ask, the topic counts tell me where to start.</p><div class="links"><a class="cta" href="https://carolinebyrnes25.github.io/baby-answers/">Browse the guides</a><a href="https://github.com/carolinebyrnes25/baby-answers">View project</a></div></div>
+<figure class="phones"><button><img src="screens/topics.webp" alt="Baby Answers · Topics"></button><button><img src="screens/night.webp" alt="Baby Answers · Night mode"></button><figcaption>Original app screens · Select to enlarge</figcaption></figure></article>
+<article id="murph"><div><small>MURPH TRAINING PLAN · SCREEN GALLERY</small><h2>Murph Tracker</h2>
+<p>Murph is a well-known CrossFit workout. Run a mile, do 100 pull-ups, 200 push-ups and 300 squats, then run another mile. I built a training plan that breaks that goal into four phases and shows what to do each day.</p><div class="choices" role="group" aria-label="Murph Tracker screens"><button aria-pressed="true" data-img="screens/workout.webp" data-note="A target date gives you a schedule. Your workout log tells you whether you’re keeping up and when you’re likely to finish.">Workout</button><button aria-pressed="false" data-img="screens/progress.webp" data-note="I kept strength tests separate from attendance. A streak alone can’t tell you whether you’re ready for the next phase.">Progress</button><button aria-pressed="false" data-img="screens/history.webp" data-note="A difficulty score lets me scan weeks of workouts. Expanding a day brings back the exercises, sets and notes together.">History</button></div>
+<p class="caption" aria-live="polite">A target date gives you a schedule. Your workout log tells you whether you’re keeping up and when you’re likely to finish.</p><div class="links"><a class="cta" href="https://github.com/carolinebyrnes25/murph-tracker">Explore the project</a><a href="https://github.com/carolinebyrnes25/murph-tracker/blob/main/js/workout.js">View workout code</a></div></div>
+<figure class="phones"><button><img src="screens/workout.webp" alt="Murph Tracker · Workout"></button><button><img src="screens/progress.webp" alt="Murph Tracker · Progress"></button><figcaption>Original app screens · Fictional training log · Select to enlarge</figcaption></figure></article>
+<article id="holiday"><div><small>FAMILY REGISTRY · INTERACTIVE DEMO</small><h2>Holiday List</h2>
+<p>I wanted to send our family one list of things we actually needed for our son. After buying a gift, relatives mark it purchased so everyone else can see what’s taken and we don’t end up with duplicates.</p><div class="choices" role="group" aria-label="Holiday List screens"><button aria-pressed="true" data-img="registry/preview.png" data-note="One link works for the whole family. The gift stays on the list after someone buys it, with a clear Purchased label.">Gifts</button><button aria-pressed="false" data-img="registry/books.png" data-note="I grouped the gifts by what people like to give. A grandparent looking for a bedtime story can go straight to Books.">Books</button><button aria-pressed="false" data-img="registry/owner.png" data-note="I pick the items and sizes our son needs. I can hide anything he’s outgrown and bring it back if we change our minds.">Owner view</button></div>
+<p class="caption" aria-live="polite">One link works for the whole family. The gift stays on the list after someone buys it, with a clear Purchased label.</p><div class="links"><a class="cta" href="registry/">Try the registry</a><a href="https://github.com/carolinebyrnes25/carolinebyrnes25/tree/main/docs/registry">How it works</a></div></div>
+<figure class="wide"><button><img src="registry/preview.png" alt="Holiday List · Gifts"></button><figcaption>Fictional list with original illustrations · Select a screen to enlarge</figcaption></figure></article>
+<footer><a href="https://github.com/carolinebyrnes25">More on GitHub ↗</a><a href="#">Back to top ↑</a></footer></main>
+<dialog aria-label="Enlarged screen"><button>Close ×</button><img alt=""></dialog>
+<script>
+const modal=document.querySelector('dialog'),large=modal.querySelector('img');
+modal.onclick=e=>{if(e.target!==large)modal.close()};
+for(const a of document.querySelectorAll('article')){
+ const shots=a.querySelectorAll('figure img'), choices=[...a.querySelectorAll('.choices button')];
+ function setShot(img,btn){img.src=btn.dataset.img;img.alt=a.querySelector('h2').textContent+' · '+btn.textContent}
+ choices.forEach((btn,i)=>btn.onclick=()=>{
+ choices.forEach(x=>x.setAttribute('aria-pressed',String(x===btn)));
+ a.querySelector('.caption').textContent=btn.dataset.note;
+ setShot(shots[0],btn);if(shots[1])setShot(shots[1],choices[(i+(a.id==='baby'?2:1))%3])
+ });
+ shots.forEach(x=>x.parentNode.onclick=()=>{large.src=x.src;large.alt=x.alt;modal.showModal()})
+}
+</script></body></html>
